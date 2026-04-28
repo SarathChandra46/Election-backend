@@ -1,0 +1,17 @@
+package com.sarath.model;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "voters")
+public class Voter {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long id;
+    
+    private String name;
+    private String email;
+    private boolean hasVoted;
+
+    // Getters and Setters are required!
+}

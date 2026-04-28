@@ -1,0 +1,5 @@
+package com.springbootsql.controller;
+
+public class userController {
+
+}
